@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.builder/
+*.log
+.DS_Store
+.env*.local
+next-env.d.ts
